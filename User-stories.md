@@ -47,3 +47,5 @@
 ### **12# User Story “Lyd”**
 * Der skal være lyd til spillet samt noget baggrundsmusik
 
+### **13# User Story “Database”**
+* Der skal være en database, med savefiles der gemmer spillerens fremgang
