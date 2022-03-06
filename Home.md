@@ -1,1 +1,3 @@
-Welcome to the Eksamensprojekt wiki!
+Dette er wikien til vores eksamensprojekt
+
+Note til Anders: "Tidsestimater for tasks er i issue kommentarerne, iterationer er i milestones, og klassediagrammet gav ikke god mening at lave på nuværende tidspunkt da vi ikke har godt overblik over hvilke klasser der skal anvendes til fx. dungeon generation og hvad den så skal indeholde"
