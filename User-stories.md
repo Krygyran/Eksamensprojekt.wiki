@@ -4,8 +4,8 @@
 * Brugeren skal kunne have en model som brugeren kan kontrollere. Brugeren har et livsmeter, og mister alle sine powerups hvis brugeren dør.
 
 
-### **2# User story “Skud”**
-* Brugeren skal have skud som kan affyres. Skuddene skal have evnen til at skade fjende. 
+### **2# User story “Angreb”**
+* Brugeren skal have skud som kan affyres. Skuddene skal have evnen til at skade fjende. Brugeren skal altid have valgmuligheden mellem 2 angreb 
 
 
 ### **3# User story “Våben”**
@@ -17,7 +17,7 @@
 
 
 ### **5# User story “Map”**
-* Brugeren skal kunne bevæge sig rundt mellem forskellige rum såsom et battle rum, item rum og en butik
+* Brugeren skal kunne bevæge sig rundt mellem forskellige rum såsom et battle rum, item rum og en butik.
 
 
 ### **6# User story “Tilfældighed”**
@@ -25,7 +25,7 @@
 
 
 ### **7# User story “Boss”**
-* Spilleren skal kunne kæmpe mod en boss i slutningen af spillet. 
+* Spilleren skal kunne kæmpe mod en eller flere forskellige bosser i spillet, som er sværere og mere avanceret en normale fjender. 
 
 
 ### **8# User story “Shop”**
@@ -42,3 +42,8 @@
 
 ### **11# User Story “Main menu”**
 * En main menu som kan bruges til at starte spillet og gå ud af spillet. 
+
+
+### **12# User Story “Lyd”**
+* Der skal være lyd til spillet samt noget baggrundsmusik
+
