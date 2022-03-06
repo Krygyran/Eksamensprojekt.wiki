@@ -1,4 +1,4 @@
-## Herunder ses vores 11 user stories
+## Herunder ses vores 12 user stories
 
 ### **1# User Story “Player"**
 * Brugeren skal kunne have en model som brugeren kan kontrollere. Brugeren har et livsmeter, og mister alle sine powerups hvis brugeren dør.
