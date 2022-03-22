@@ -1,1 +1,0 @@
-Vores Tidsestimat af vores program er omkring 
