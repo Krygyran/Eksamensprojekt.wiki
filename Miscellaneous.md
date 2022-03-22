@@ -22,6 +22,6 @@ Vi kommer til at bruge meget tid på iterationerne 2, 3 og 4. Eftersom her er de
 I iteration 2 bruger vi det meste af vores tid på at tilføje forskellige våben og fjender 
 Iteration 3 tager længst tid eftersom at vi skal arbejde med random dungeon generation. Og samtidig skal der laves unikke rum hvor at deres lokation er randomly generated, denne periode er den som bekymrer os mest tid da det tager lang tid og er meget kompleks, så hvis vi fejler i det kan det skubbe hele projektet tilbage og vi har valgt at ikke have særligt meget tid til overs. 
 Iteration 4 er dedikeret til at kunne have bosser, super items som artifakter, guld og butikker. 
-Hvis disse iterationer er færdiggjort burde programmet være næsten færdigt og vi kan færdiggøre rapporten.  
+
 
 
