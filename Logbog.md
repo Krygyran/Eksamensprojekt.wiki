@@ -7,3 +7,7 @@ Til at starte med, har vi rettet projektstyringen, som læreren har givet feedba
 Klassediagrammet er blevet færdiggjort, og samlede tidsestimat er lavet.
 Selve dannelsen af programmet er sat i gang, hvor Player og Player movement er færdigt. 
 Derefter blev skuddene også lavet, samt et dash playeren kan lave. 
+
+
+**23. marts 2022**
+Vi fik arbejdet på at få lavet dash og melee angreb færdige som var det sidste vi manglet for at færdiggøre iteration 1. Vi færdiggjorde dash og melee angreb som betyder at iteration 1 er lavet færdig og vi gør os klar til at arbejde på Iteration 2 på næste onsdag. Lige nu følger vi faktisk ikke tidsplanen da vi er 3 moduler foran.
