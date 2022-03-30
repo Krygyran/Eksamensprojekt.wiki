@@ -11,3 +11,6 @@ Derefter blev skuddene også lavet, samt et dash playeren kan lave.
 
 **23. marts 2022**
 Vi fik arbejdet på at få lavet dash og melee angreb færdige som var det sidste vi manglet for at færdiggøre iteration 1. Vi færdiggjorde dash og melee angreb som betyder at iteration 1 er lavet færdig og vi gør os klar til at arbejde på Iteration 2 på næste onsdag. Lige nu følger vi faktisk ikke tidsplanen da vi er 3 moduler foran.
+
+**30. Marts 2022**
+Vi har klargort våben systemet, og vi har nu gjort programmet klar til at tilføje flere våben. Vi har også holdt et statusmøde med vores vejledere.
