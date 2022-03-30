@@ -4,11 +4,15 @@ For at teste vores program har vi tænkt os først at lave en paper-prototype fo
 En af målene af spillet vil være at få vores spil til at føles som et virkeligt spil, derfor vil vi gerne teste det igennem en bruger test. Dette gøres gennem et spørgeskema som ville stille spørgsmål om de syntes at spillet er sjovt og om det føltes godt at spille.
 
 
-### Paper prototype
-To be done
+### Brugertest 1 - Udført 28/3/2022
+For denne test var fokuset på spillets controls. Inden de to testpersoner testede programmet, blev de fortalt hvordan man bevægede sig, skød, slog, og dashede. Derefter blev de fortalt at de skulle prøve at lege med programmets controls. De to testpersoner gav så den følgende respons:
 
-### Brugertest 1
-To be done
+"_Spillets controls gav egentlig fin mening. Det føles fedt at kunne dashe rundt i spillet, imens man skyder. Det minder også lidt om et andet spil som hedder Enter the Gungeon som har lidt samme controls_"
+
+"_Spillet føles fint, dog kunne der godt lige være mere information på skærmen, som fx hvornår man kan bruge sit dash igen_"
+
+
+Ud fra disse brugertests vidste vi så hvad der skulle arbejdes på i forhold til controls. Samtidig fandt vi også ud af at vores controls føltes gode at bruge, hvilket var det vi håbede på.
 
 ### Brugertest 2
 To be done
