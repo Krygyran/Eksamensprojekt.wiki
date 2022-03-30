@@ -26,12 +26,6 @@ To be done
 ### Brugertest 5
 To be done
 
-### Brugertest 6
-To be done
-
-### Brugertest 7
-To be done
-
 
 
 
