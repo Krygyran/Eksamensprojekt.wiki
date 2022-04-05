@@ -14,4 +14,5 @@ Grøn er iteration 2
 Rød er iteration 3 
 
 Brun er iteration 4
+![Burndown](https://user-images.githubusercontent.com/70943974/161761571-9f812867-2f99-411f-a147-619b9966f6db.png)
 
