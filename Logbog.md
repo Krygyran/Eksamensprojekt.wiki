@@ -17,3 +17,6 @@ Vi har klargort våben systemet, og vi har nu gjort programmet klar til at tilf�
 
 **1. april 2022**
 I dag har vi tilføjet forskellige våben til spillet. Dette inkluderer en normal pistol, maskingevær, shotgun og flammekaster. Vi har også implementeret et system der gør at man let kan skifte mellem disse våben. Næste gang er fokus på fjender.
+
+**5. april 2022**
+I dag har vi næsten færdiggjort iteration 2. I dag har vi tilføjet 4 forskellige fjender med hver deres angrebsmønster. Samtidig har vi også leget med våbene så de kan interegere med fjenderne og skade dem. Til sidst har vi også tilføjet kollision mellem spillets forskellige elementer. I morgen er planen at færdiggøre denne iteration samt at få testet den.
