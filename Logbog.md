@@ -20,3 +20,7 @@ I dag har vi tilføjet forskellige våben til spillet. Dette inkluderer en norma
 
 **5. april 2022**
 I dag har vi næsten færdiggjort iteration 2. I dag har vi tilføjet 4 forskellige fjender med hver deres angrebsmønster. Samtidig har vi også leget med våbene så de kan interegere med fjenderne og skade dem. Til sidst har vi også tilføjet kollision mellem spillets forskellige elementer. I morgen er planen at færdiggøre denne iteration samt at få testet den.
+
+
+**6. april 2022** 
+I dag fik vi gjort iteration 2 færdigt. Da vi nu har tilføjet en raketstyr som alternativt våben, i dag har vi også begyndt at arbejde på at lave Procedual dungeon generation eller PDG ved at læse op på hvordan forskellige succesfulde video spil har lavet PDG. Vi har også begyndt at kigge pseudo kode til vores PDG.  
