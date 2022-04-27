@@ -25,3 +25,8 @@ I dag har vi næsten færdiggjort iteration 2. I dag har vi tilføjet 4 forskell
 **6. april 2022** 
 I dag fik vi gjort iteration 2 færdigt. Da vi nu har tilføjet en raketstyr som alternativt våben, i dag har vi også begyndt at arbejde på at lave Procedual dungeon generation eller PDG ved at læse op på hvordan forskellige succesfulde video spil har lavet PDG. Vi har også begyndt at kigge pseudo kode til vores PDG.
 Vi har også skrevet problem formulering til vores rapport 
+
+
+
+**27. april 2022** 
+Vi arbejderet på at lave random dungeon generation til vores rogue like, hvor at vi fik lavet rooms færdig og vi er stadig væk igang med at lave kamera. Samtidig har vi fortsættet med at skrive på vores rapport. 
