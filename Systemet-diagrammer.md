@@ -8,7 +8,7 @@ Her ses et foreløbeligt flowchart til programmet. Dette flowchart beskriver hvo
 
 ### Class diagram
 Dette er det forløbelige klasse diagram. Dette diagram vil blive ændret i færd med at programmet udvikles
-![image](https://user-images.githubusercontent.com/70944576/165938437-6f39c2fb-c738-40a5-b9d8-d9665f001614.png)
+![image](https://user-images.githubusercontent.com/70944576/165945180-bc88ea61-77f0-4979-a703-752a0d46a05a.png)
 
 
 
