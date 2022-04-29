@@ -30,3 +30,6 @@ Vi har også skrevet problem formulering til vores rapport
 
 **27. april 2022** 
 Vi arbejderet på at lave random dungeon generation til vores rogue like, hvor at vi fik lavet rooms færdig og vi er stadig væk igang med at lave kamera. Samtidig har vi fortsættet med at skrive på vores rapport. 
+
+**29. april 2022** 
+Vi har fundet en optimal måde at lave dungeon generation på til vores spil. Rapporten fortsættes.
