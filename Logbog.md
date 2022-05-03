@@ -33,3 +33,6 @@ Vi arbejderet på at lave random dungeon generation til vores rogue like, hvor a
 
 **29. april 2022** 
 Vi har fundet en optimal måde at lave dungeon generation på til vores spil. Rapporten fortsættes.
+
+**3. maj 2022**
+I dag har vi fået de forskellige rum til at virke, hvilket betyder at iteration 3 nu er færdig. Derudover er der også blevet tilføjet mere til rapporten, samt fået diskuteret omkring udseendet af spillet.
