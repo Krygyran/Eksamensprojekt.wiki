@@ -36,3 +36,6 @@ Vi har fundet en optimal måde at lave dungeon generation på til vores spil. Ra
 
 **3. maj 2022**
 I dag har vi fået de forskellige rum til at virke, hvilket betyder at iteration 3 nu er færdig. Derudover er der også blevet tilføjet mere til rapporten, samt fået diskuteret omkring udseendet af spillet.
+
+**4. maj 2022**
+Iteration 3 er blevet færdiggjort, og vi har lavet statusmøde. Vi har også fået lavet en brainstorm til de kommende iterationer
