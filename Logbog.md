@@ -39,3 +39,7 @@ I dag har vi fået de forskellige rum til at virke, hvilket betyder at iteration
 
 **4. maj 2022**
 Iteration 3 er blevet færdiggjort, og vi har lavet statusmøde. Vi har også fået lavet en brainstorm til de kommende iterationer
+
+
+**5. maj 2022**
+Iterationernes deadline er blevet rykket, Gameplay tweaking, som er en task, er blevet tilføjet til iteration 4, estimeret tid er 3 timer. 
