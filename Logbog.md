@@ -15,6 +15,7 @@ Vi fik arbejdet på at få lavet dash og melee angreb færdige som var det sidst
 **30. Marts 2022**
 Vi har klargort våben systemet, og vi har nu gjort programmet klar til at tilføje flere våben. Vi har også holdt et statusmøde med vores vejledere.
 
+
 **1. april 2022**
 I dag har vi tilføjet forskellige våben til spillet. Dette inkluderer en normal pistol, maskingevær, shotgun og flammekaster. Vi har også implementeret et system der gør at man let kan skifte mellem disse våben. Næste gang er fokus på fjender.
 
@@ -42,4 +43,5 @@ Iteration 3 er blevet færdiggjort, og vi har lavet statusmøde. Vi har også f�
 
 
 **5. maj 2022**
-Iterationernes deadline er blevet rykket, Gameplay tweaking, som er en task, er blevet tilføjet til iteration 4, estimeret tid er 3 timer. 
+Iterationernes deadline er blevet rykket, Gameplay tweaking, som er en task, er blevet tilføjet til iteration 4, estimeret tid er 3 timer. Vi har lavet en brugerundersøgelse. Vi har også specificeret hvordan bosserne i iteration 4 skal se ud.
+
