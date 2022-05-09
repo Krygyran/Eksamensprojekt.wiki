@@ -45,3 +45,6 @@ Iteration 3 er blevet færdiggjort, og vi har lavet statusmøde. Vi har også f�
 **5. maj 2022**
 Iterationernes deadline er blevet rykket, Gameplay tweaking, som er en task, er blevet tilføjet til iteration 4, estimeret tid er 3 timer. Vi har lavet en brugerundersøgelse. Vi har også specificeret hvordan bosserne i iteration 4 skal se ud.
 
+**9. maj 2022**
+I dag er der blevet lavet på iteration 4, herunder er der blevet lavet både shop, coins og gameplay tweaking. Under den sidste lavede vi et scoresystem som opfordrer spilleren til at spille mere aggressivt. Samtidig har vi også tilføjet et reset til vores dash slash da vi syntes at det ville være sejt.
+
