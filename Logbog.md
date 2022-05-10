@@ -48,3 +48,6 @@ Iterationernes deadline er blevet rykket, Gameplay tweaking, som er en task, er 
 **9. maj 2022**
 I dag er der blevet lavet på iteration 4, herunder er der blevet lavet både shop, coins og gameplay tweaking. Under den sidste lavede vi et scoresystem som opfordrer spilleren til at spille mere aggressivt. Samtidig har vi også tilføjet et reset til vores dash slash da vi syntes at det ville være sejt.
 
+
+**10. Maj 2022**
+Vi fik arbejdet videre på programmet og samtidig blev der skrevet på rapporten. Vi fik færdiggjort Iteration 4. Vi fik lavet bosserne færdigt og samtidig fik vi lavet butikken færdig
