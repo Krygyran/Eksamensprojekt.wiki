@@ -51,3 +51,8 @@ I dag er der blevet lavet på iteration 4, herunder er der blevet lavet både sh
 
 **10. Maj 2022**
 Vi fik arbejdet videre på programmet og samtidig blev der skrevet på rapporten. Vi fik færdiggjort Iteration 4. Vi fik lavet bosserne færdigt og samtidig fik vi lavet butikken færdig
+
+
+
+**11. Maj 2022**
+Vi fik arbejdet på de sidste dele af gameplay og fik færdiggjort skeletet af spillet. Som betød at det eneste vi mangler at opdatere er databasen og at få spillet til at se pænere ud. Vi bruger elevtimerne på at færdiggøre look and feel af spillet og skrive rapporten
