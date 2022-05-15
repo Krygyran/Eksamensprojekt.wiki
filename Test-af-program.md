@@ -20,12 +20,18 @@ Ud fra disse brugertests vidste vi så hvad der skulle arbejdes på i forhold ti
 
 ### Brugertest 2 - Udført 4/5/2022
 Under anden brugertest ville vi have vores forsøgspersoner til at vurdere, hvordan spillet i sig selv føles at spille. Anden brugertest var lavet kvantitativ. Vi fik de forskellige brugere til at svare på de følgende spørgsmål, efter de testede vores program:
-Er spillet intuitivt? (1-5)
-Hvordan er sværhedsgraden? (1-5)
-I hvor høj grad kan du se/mærke at du rammer fjenderne: (1-5)
-I hvor høj grad kan du se/mærke at du selv bliver ramt (1-5)
-Hvor stor føles spillets verden (1-5)
-Er der noget du ville tilføje til spillet?
+
+- Er spillet intuitivt? (1-5)
+
+- Hvordan er sværhedsgraden? (1-5)
+
+- I hvor høj grad kan du se/mærke at du rammer fjenderne: (1-5)
+
+- I hvor høj grad kan du se/mærke at du selv bliver ramt (1-5)
+
+- Hvor stor føles spillets verden (1-5)
+
+- Er der noget du ville tilføje til spillet?
 
 Vi fik brugerne til at give point fra 1 til 5, i hvor høj grad spillet fungerede for dem. For den første fik vi et gennemsnitspoint på 4. For at opsummere hvad de forskellige bruger ønskede, var den primære grund, at våbensystemet ikke føltes helt korrekt. At det var lidt svært at forstå, hvordan våbnene skulle skiftes. 
 
@@ -42,12 +48,20 @@ Dog var der en masse ønsker om en boss til spillet. Brugeren vidste det selvfø
 
 ### Brugertest 3 - Udført 14/5/2022
 Den sidste brugertest er vores endelige program, hvor alle elementer for spillet testes. Dette gælder vores shop system, de forskellige slags modstandere vi har tilføjet, partikler og bosserne. Sidste brugertest har vi valgt at lave kvantitativt. Med dette har vi spurgt vores brugere de følgende spørgsmål, som de skulle give point fra 1 - 5:
-Hvordan fungere shoppen? (1-5)
-Hvordan er sværhedsgraden i forhold til normale modstandere? (1-5)
-Hvordan er sværhedsgraden i forhold til bosserne? (1-5)
-Hvordan fungere artefakterne i forhold til balance af spillet? (1-5)
-Hvor tydeligt er hjælpemanualen der vises i starten af spillet? (1-5)
-Hvor visuelt godt ser spillets menu ud? (1-5)
+
+- Hvordan fungere shoppen? (1-5)
+
+- Hvordan er sværhedsgraden i forhold til normale modstandere? (1-5)
+
+- Hvordan er sværhedsgraden i forhold til bosserne? (1-5)
+
+- Hvordan fungere artefakterne i forhold til balance af spillet? (1-5)
+
+- Hvor tydeligt er hjælpemanualen der vises i starten af spillet? (1-5)
+
+- Hvor visuelt godt ser spillets menu ud? (1-5)
+
+
 Shoppen syntes de fleste ikke at der var store problemer med, og gav gennemsnitligt 4 point. Der var lidt med, at shoppen ikke kom op nogle gange, da det er tilfældigt, hvornår du kan bruge shoppen. Desuden gav shoppen ikke tilgang til alle våben, men kun mellem 2 valgmuligheder. Men selve funktionen fungere meget fint. 
 Efter ændringerne for vores normale modstandere, har størstedelen af dem vi testede programmet på, sagt at sværhedsgraden godt kan være 4 til 5. Der er generelt mange projektiler som skal undviges, og flere forskellige modstandere gør det mere udfordrende, er en generel kommentar.
 Bosserne har gennemsnitligt fået en score på 5. Den første boss har mange sagt, er meget udfordrende, fordi den lige pludselig skifter fra at være passiv til aggressiv. Den anden boss begynder at jagte efter dig, og dasher også. Den sidste boss har alle sagt, klart er den sværeste, da den gør dig langsommere, og har et angreb, der er svært at undvige. Der blev nævnt, at bosserne var gode, og gjorde det svære at klare spillet. Testpersonerne kommenterede også på, hvordan de kunne lide, at ingen af bosserne angriber på samme måde, og at det giver mere identitet til selve bosserne.
